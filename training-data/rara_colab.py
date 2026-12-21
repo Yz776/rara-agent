@@ -6,6 +6,9 @@
 # 1. Buka colab.research.google.com → Runtime: T4 GPU (gratis)
 # 2. Upload rara_training_v2.jsonl (klik folder icon di kiri → upload)
 # 3. Run semua cell ↓ (total ~10 menit)
+#
+# CATATAN: untuk versi Colab dengan konversi protokol <tool> teks, cleaning data,
+# dan split train/holdout, pakai rara_finetune_colab.ipynb (file utama baru).
 # ═══════════════════════════════════════════════════════════════
 
 # ── CELL 1: Install ──
